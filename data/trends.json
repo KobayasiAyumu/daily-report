@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-11-23T02:03:26Z"
+    "last_updated": "2026-11-24T05:40:26Z"
   },
   "trends": {
     "qiita": [
       {
         "title": "もういい加減\"技術勉強会\"やめませんか？",
         "url": "https://qiita.com/kotowazaman/items/9ee7c475a475e7527b0e",
-        "likes": 609,
+        "likes": 621,
         "author": "kotowazaman",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/2653361/7cf24d7adb84adfd024883cdde391442d5c517d0/large.png?1791250261",
         "tags": [
@@ -18,7 +18,7 @@
       {
         "title": "部下がClaudeっぽいスライドしか出してこなくてウンザリしてる上司はこれを使わせなさい",
         "url": "https://qiita.com/nuco_d/items/b279477cbcdbe5921abd",
-        "likes": 388,
+        "likes": 394,
         "author": "nuco_d",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3893490/profile-images/1734314245",
         "tags": [
@@ -32,7 +32,7 @@
       {
         "title": "「ざっくり工数どのくらい？」に「ざっくり工数このくらい」で答えてはいけない",
         "url": "https://qiita.com/tsutorm/items/c9ab1e1c64474c341d77",
-        "likes": 114,
+        "likes": 116,
         "author": "tsutorm",
         "avatar_url": "https://qiita-image-store.s3.amazonaws.com/0/76630/profile-images/1538798020",
         "tags": [
@@ -42,6 +42,20 @@
           "工数"
         ],
         "created_at": "2026-11-13T11:03:33+09:00"
+      },
+      {
+        "title": "手書きをやめた途端、ブログが全部AI臭くなったあなたへ！ マシにする方法教えます",
+        "url": "https://qiita.com/minorun365/items/faa50b7662b86e1df29c",
+        "likes": 78,
+        "author": "minorun365",
+        "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/1633856/c226bc34ac6c45a21f5e512d1c72a6f097494578/x_large.png?1699954976",
+        "tags": [
+          "AI",
+          "ClaudeCode",
+          "技術ブログ",
+          "文章術"
+        ],
+        "created_at": "2026-11-22T20:56:55+09:00"
       },
       {
         "title": "AI開発のセキュリティは設計で証明！今後エンジニアに求められるスキルを完全解説",
@@ -55,20 +69,6 @@
           "設計"
         ],
         "created_at": "2026-11-15T17:03:34+09:00"
-      },
-      {
-        "title": "Fable 5.2でGTA 6 Osaka Cityを作ってみた",
-        "url": "https://qiita.com/7mpy/items/5710fef43ba0e59204c6",
-        "likes": 65,
-        "author": "7mpy",
-        "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/435735/7114fc555047d471192b44e6fd4d8287a6f2245a/x_large.png?1684110046",
-        "tags": [
-          "AI",
-          "ClaudeCode",
-          "生成AI",
-          "AIエージェント"
-        ],
-        "created_at": "2026-11-10T22:38:25+09:00"
       },
       {
         "title": "【AWS】AWS EmulatorでCDK/Terraformのスタックはどこまで動くか【AWSEmulator】",
@@ -87,46 +87,46 @@
     ],
     "zenn": [
       {
-        "title": "SideLoadをしよう！〜SideStoreをiPhone単体で入れる〜(SideInstaller編)",
-        "url": "https://zenn.dev/l_port8000/articles/7550549e6e9970",
-        "author": "一樹（いつき）",
-        "date": "Sun, 22 Nov 2026 03:46:17 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--gKBdvAIo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SideLoad%25E3%2582%2592%25E3%2581%2597%25E3%2582%2588%25E3%2581%2586%25EF%25BC%2581%25E3%2580%259CSideStore%25E3%2582%2592iPhone%25E5%258D%2598%25E4%25BD%2593%25E3%2581%25A7%25E5%2585%25A5%25E3%2582%258C%25E3%2582%258B%25E3%2580%259C%2528SideInstaller%25E7%25B7%25A8%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25B8%2580%25E6%25A8%25B9%25EF%25BC%2588%25E3%2581%2584%25E3%2581%25A4%25E3%2581%258D%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVkMTVmN2ExZTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "コーディングエージェントが変えたOSS開発のプロセスと喜び",
+        "url": "https://zenn.dev/cybergarage/articles/5ee7ac6b3b0565",
+        "author": "cybergarage",
+        "date": "Mon, 23 Nov 2026 17:37:18 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--bsu2trYI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%258C%25E5%25A4%2589%25E3%2581%2588%25E3%2581%259FOSS%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2582%25B9%25E3%2581%25A8%25E5%2596%259C%25E3%2581%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:cybergarage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg2NjNlM2U0MmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "Next.jsのストリーミングはLambda Web Functionsで動くか",
-        "url": "https://zenn.dev/ryota_09/articles/nextjs-suspense-streaming-lambda-web-functions",
-        "author": "りょた",
-        "date": "Sun, 22 Nov 2026 02:30:19 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--UZWuJIGq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Next.js%25E3%2581%25AE%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%25AFLambda%2520Web%2520Functions%25E3%2581%25A7%25E5%258B%2595%25E3%2581%258F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258A%25E3%2582%2587%25E3%2581%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI2Mzg3YjI4MWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "S3 Vectors は RAG のベクトルストアに使えるか（40問で検証＋ハイブリッド検索に関する追記）",
+        "url": "https://zenn.dev/shino_i/articles/faeef70f08124c",
+        "author": "伊佐眞皇(Shino Isa)",
+        "date": "Mon, 23 Nov 2026 15:57:58 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--YuXNKQZW--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:S3%2520Vectors%2520%25E3%2581%25AF%2520RAG%2520%25E3%2581%25AE%25E3%2583%2599%25E3%2582%25AF%25E3%2583%2588%25E3%2583%25AB%25E3%2582%25B9%25E3%2583%2588%25E3%2582%25A2%25E3%2581%25AB%25E4%25BD%25BF%25E3%2581%2588%25E3%2582%258B%25E3%2581%258B%25EF%25BC%258840%25E5%2595%258F%25E3%2581%25A7%25E6%25A4%259C%25E8%25A8%25BC%25EF%25BC%258B%25E3%2583%258F%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2589%25E6%25A4%259C%25E7%25B4%25A2%25E3%2581%25AB%25E9%2596%25A2%25E3%2581%2599%25E3%2582%258B%25E8%25BF%25BD%25E8%25A8%2598%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25BC%258A%25E4%25BD%2590%25E7%259C%259E%25E7%259A%2587%2528Shino%2520Isa%2529%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiMzM1OWE3Y2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "Orca Botsが良さそう、何ができるのか",
-        "url": "https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro",
-        "author": "Sota Nakamura",
-        "date": "Sat, 21 Nov 2026 15:14:13 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--S_LenUj1--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Orca%2520Bots%25E3%2581%258C%25E8%2589%25AF%25E3%2581%2595%25E3%2581%259D%25E3%2581%2586%25E3%2580%2581%25E4%25BD%2595%25E3%2581%258C%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Sota%2520Nakamura%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZmZmUxMWMyMTEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:KG%25E3%2583%25A2%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25BA%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y1ODgzODE3MjYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "JSConf JP 2026に参加記録・初登壇の反省など",
+        "url": "https://zenn.dev/igrep/articles/2026-11-jsconfjp",
+        "author": "YAMAMOTO Yuji",
+        "date": "Mon, 23 Nov 2026 15:08:26 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--wVz314hA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:JSConf%2520JP%25202026%25E3%2581%25AB%25E5%258F%2582%25E5%258A%25A0%25E8%25A8%2598%25E9%258C%25B2%25E3%2583%25BB%25E5%2588%259D%25E7%2599%25BB%25E5%25A3%2587%25E3%2581%25AE%25E5%258F%258D%25E7%259C%2581%25E3%2581%25AA%25E3%2581%25A9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:YAMAMOTO%2520Yuji%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QzNWJhYTQ2ZWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "【TLA+】AIにテストケースを書かせるな。ルールを書け",
-        "url": "https://zenn.dev/karamage/articles/73027ee36796dc",
-        "author": "karamage",
-        "date": "Sat, 21 Nov 2026 02:12:39 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--EstRBN16--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590TLA%252B%25E3%2580%2591AI%25E3%2581%25AB%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%25E3%2582%2592%25E6%259B%25B8%25E3%2581%258B%25E3%2581%259B%25E3%2582%258B%25E3%2581%25AA%25E3%2580%2582%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E6%259B%25B8%25E3%2581%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "iOSエンジニアのための OAuth 2.0 + PKCE 入門 ― 仕組みを理解してから、Swiftで実装する",
+        "url": "https://zenn.dev/mobile_app_tec/articles/ios-oauth2-pkce-native-app",
+        "author": "小林　慎吾",
+        "date": "Mon, 23 Nov 2026 13:56:35 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--ckrdDsPV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:iOS%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%2520OAuth%25202.0%2520%252B%2520PKCE%2520%25E5%2585%25A5%25E9%2596%2580%2520%25E2%2580%2595%2520%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%2597%25E3%2581%25A6%25E3%2581%258B%25E3%2582%2589%25E3%2580%2581Swift%25E3%2581%25A7%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E5%25B0%258F%25E6%259E%2597%25E3%2580%2580%25E6%2585%258E%25E5%2590%25BE%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwZGQ4ZTE0ZWYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2582%25BA%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFjMWFkNjI2NmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "寝てる間に自動で動くAIエージェントを誰でも作れる：10分でわかる pstack 実践ガイド",
-        "url": "https://zenn.dev/canly/articles/ca6875cd79539f",
-        "author": "haginota",
-        "date": "Fri, 20 Nov 2026 09:04:40 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--7-tl12Sp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AF%259D%25E3%2581%25A6%25E3%2582%258B%25E9%2596%2593%25E3%2581%25AB%25E8%2587%25AA%25E5%258B%2595%25E3%2581%25A7%25E5%258B%2595%25E3%2581%258FAI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E8%25AA%25B0%25E3%2581%25A7%25E3%2582%2582%25E4%25BD%259C%25E3%2582%258C%25E3%2582%258B%25EF%25BC%259A10%25E5%2588%2586%25E3%2581%25A7%25E3%2582%258F%25E3%2581%258B%25E3%2582%258B%2520pstack%2520%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:haginota%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwYjI3NWVjYTkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AB%25E3%2583%25B3%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVJTSnhNaUN1QnROaU9oQ044VGE4OXdRb0YzendnTEw5cm9aZ3A5WHNLUDFCcDlIemU9czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "【技術書典21】17人の開発者と作った合同誌『AI キャラクター開発 十人十色』、会場50部が完売しました！！！",
+        "url": "https://zenn.dev/mei999/articles/33f2965b3c021c",
+        "author": "めい",
+        "date": "Mon, 23 Nov 2026 12:52:08 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--JmVyX7wg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E6%258A%2580%25E8%25A1%2593%25E6%259B%25B8%25E5%2585%25B821%25E3%2580%259117%25E4%25BA%25BA%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E8%2580%2585%25E3%2581%25A8%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E5%2590%2588%25E5%2590%258C%25E8%25AA%258C%25E3%2580%258EAI%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25A9%25E3%2582%25AF%25E3%2582%25BF%25E3%2583%25BC%25E9%2596%258B%25E7%2599%25BA%2520%25E5%258D%2581%25E4%25BA%25BA%25E5%258D%2581%25E8%2589%25B2%25E3%2580%258F%25E3%2580%2581%25E4%25BC%259A%25E5%25A0%25B450%25E9%2583%25A8%25E3%2581%258C%25E5%25AE%258C%25E5%25A3%25B2%25E3%2581%2597%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25EF%25BC%2581%25EF%25BC%2581%25EF%25BC%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2581%25E3%2581%2584%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lLMlNlT0Jrb3VfMzZlVHMwaVY3dzYzU2pRWUlkWXROVVVGQl9oLVhZPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス",
-        "url": "https://zenn.dev/nttdata_tech/articles/9562962cc181a1",
-        "author": "Kazuma Yoshimoto | 吉本 和真",
-        "date": "Thu, 19 Nov 2026 07:28:27 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--vYXJzE2N--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AE%25E4%25BB%25A3%25E3%2582%258F%25E3%2582%258A%25E3%2581%25AB%25E5%258B%2595%25E3%2581%258FAgent%25E3%2581%25B8%25E3%2580%2582Claude%2520Code%25E3%2581%25A8Codex%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25E8%2587%25AA%25E5%25BE%258B%25E6%2594%25B9%25E5%2596%2584%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Kazuma%2520Yoshimoto%2520%257C...%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1ZjRhYzE4MTIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:NTT%2520DATA%2520TECH%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhhNjYzOTM4ZWIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Googleが実践するSTAMP/STPAとは何か？ 私たちのSREにも使えるのか",
+        "url": "https://zenn.dev/maruloop/articles/7ff108e29741b5",
+        "author": "maru",
+        "date": "Mon, 23 Nov 2026 06:56:43 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--0lUMGLEO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%25E3%2581%258C%25E5%25AE%259F%25E8%25B7%25B5%25E3%2581%2599%25E3%2582%258BSTAMP%252FSTPA%25E3%2581%25A8%25E3%2581%25AF%25E4%25BD%2595%25E3%2581%258B%25EF%25BC%259F%2520%25E7%25A7%2581%25E3%2581%259F%25E3%2581%25A1%25E3%2581%25AESRE%25E3%2581%25AB%25E3%2582%2582%25E4%25BD%25BF%25E3%2581%2588%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:maru%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI1M2VkZTBhOWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       }
     ],
     "github": [
@@ -134,23 +134,15 @@
         "name": "storytold/craft-anything",
         "description": "Craft Anything: understand how any software works, and craft your own.",
         "url": "https://github.com/storytold/craft-anything",
-        "stars": 41275,
+        "stars": 42274,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/76897702?v=4"
-      },
-      {
-        "name": "ccch1mneyyy/dsh-Go",
-        "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-        "url": "https://github.com/ccch1mneyyy/dsh-Go",
-        "stars": 30220,
-        "language": "Dart",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/268149062?v=4"
       },
       {
         "name": "deepseek-ai/dsh-superagent-prototype",
         "description": "Towards a More Autonomous Agent System",
         "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-        "stars": 24241,
+        "stars": 24394,
         "language": "TypeScript",
         "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4"
       },
@@ -158,7 +150,7 @@
         "name": "heydamir/unslop",
         "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
         "url": "https://github.com/heydamir/unslop",
-        "stars": 20312,
+        "stars": 20934,
         "language": "JavaScript",
         "owner_avatar": "https://avatars.githubusercontent.com/u/97800728?v=4"
       },
@@ -166,17 +158,25 @@
         "name": "anefzaoui/misterdownloadmanager",
         "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
         "url": "https://github.com/anefzaoui/misterdownloadmanager",
-        "stars": 16638,
+        "stars": 17424,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/1832078?v=4"
       },
       {
-        "name": "ItsNotRexed/Leonida",
-        "description": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
-        "url": "https://github.com/ItsNotRexed/Leonida",
-        "stars": 15514,
+        "name": "JuneYaooo/rea-video",
+        "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+        "url": "https://github.com/JuneYaooo/rea-video",
+        "stars": 12753,
         "language": "Python",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/300290919?v=4"
+        "owner_avatar": "https://avatars.githubusercontent.com/u/60815510?v=4"
+      },
+      {
+        "name": "libracoder/kiri",
+        "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+        "url": "https://github.com/libracoder/kiri",
+        "stars": 12718,
+        "language": "Rust",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/32944039?v=4"
       }
     ]
   }
