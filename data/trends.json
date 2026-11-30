@@ -1,24 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T02:43:46Z"
+    "last_updated": "2026-11-30T03:00:57Z"
   },
   "trends": {
     "qiita": [
       {
-        "title": "もういい加減\"技術勉強会\"やめませんか？",
-        "url": "https://qiita.com/kotowazaman/items/9ee7c475a475e7527b0e",
-        "likes": 784,
-        "author": "kotowazaman",
-        "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/2653361/7cf24d7adb84adfd024883cdde391442d5c517d0/large.png?1791250261",
-        "tags": [
-          "ポエム"
-        ],
-        "created_at": "2026-11-16T15:26:17+09:00"
-      },
-      {
         "title": "部下がClaudeっぽいスライドしか出してこなくてウンザリしてる上司はこれを使わせなさい",
         "url": "https://qiita.com/nuco_d/items/b279477cbcdbe5921abd",
-        "likes": 499,
+        "likes": 500,
         "author": "nuco_d",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/3893490/2e6988a333291f4e2f604a30cc8962e4dadee934/large.png?1795680072",
         "tags": [
@@ -32,7 +21,7 @@
       {
         "title": "情報量が4倍のQRコードを作ろう",
         "url": "https://qiita.com/reipandada/items/17496db6ac5f64a5e61a",
-        "likes": 256,
+        "likes": 259,
         "author": "reipandada",
         "avatar_url": "https://avatars.githubusercontent.com/u/121799552?v=4",
         "tags": [
@@ -59,7 +48,7 @@
       {
         "title": "日本語サイトで指定しておきたいCSS 2026年版",
         "url": "https://qiita.com/tofu_frontend/items/6a1bb7d80a58736eef0e",
-        "likes": 76,
+        "likes": 80,
         "author": "tofu_frontend",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/92211/edf64ba53eb224316763111418252fbbfb2a8e69/x_large.png?1784328270",
         "tags": [
@@ -70,7 +59,7 @@
       {
         "title": "脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する",
         "url": "https://qiita.com/heki-dm/items/77ecaacd592d1c4459df",
-        "likes": 74,
+        "likes": 75,
         "author": "heki-dm",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/2717241/profile-images/1795336301",
         "tags": [
@@ -80,90 +69,88 @@
           "cve"
         ],
         "created_at": "2026-11-22T12:42:52+09:00"
+      },
+      {
+        "title": "コードを書くコストが下がった今、ソフトウェアエンジニアリングの価値はどこにあるのか",
+        "url": "https://qiita.com/figueiredoluiz/items/1d6751643b84db67812e",
+        "likes": 74,
+        "author": "figueiredoluiz",
+        "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/88535/profile-images/1783619913",
+        "tags": [
+          "生成AI",
+          "AIエージェント",
+          "コードレビュー",
+          "AI駆動開発"
+        ],
+        "created_at": "2026-11-22T05:37:17+09:00"
       }
     ],
     "zenn": [
       {
-        "title": "Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成",
-        "url": "https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert",
+        "title": "[LLMの仕組みから理解する] Strands Decider はどう動いているのか",
+        "url": "https://zenn.dev/aws_japan/articles/strands-decider-how-it-works",
         "author": "Hikotty / Hikoto Iseda",
-        "date": "Sat, 28 Nov 2026 02:37:47 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--nQpHGYAI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Amazon%2520CloudFront%25E3%2581%25A7%25E5%259B%25BA%25E5%25AE%259AIP%25E3%2581%2582%25E3%2582%258B%25E3%2581%2584%25E3%2581%25AF%25E8%25A8%25BC%25E6%2598%258E%25E6%259B%25B8%25E3%2582%2592%25E6%258C%2581%25E3%2581%25A4%25E3%2583%25A6%25E3%2583%25BC%25E3%2582%25B6%25E3%2583%25BC%25E3%2581%25AE%25E3%2581%25BF%25E3%2581%25AE%25E3%2582%25A2%25E3%2582%25AF%25E3%2582%25BB%25E3%2582%25B9%25E3%2582%2592%25E8%25A8%25B1%25E5%258F%25AF%25E3%2581%2599%25E3%2582%258B%25E6%25A7%258B%25E6%2588%2590%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Hikotty%2520%252F%2520Hikoto%2520I...%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q5ZTY0MmNkYTMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "date": "Sun, 29 Nov 2026 07:14:55 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--EU6Veq1M--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%255BLLM%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2581%258B%25E3%2582%2589%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%2599%25E3%2582%258B%255D%2520Strands%2520Decider%2520%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2586%25E5%258B%2595%25E3%2581%2584%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Hikotty%2520%252F%2520Hikoto%2520I...%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q5ZTY0MmNkYTMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "1時間で作るPerlOS: Yet Another Perl Computer",
-        "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-        "author": "takesako",
-        "date": "Fri, 27 Nov 2026 23:32:57 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--awvuSY3e--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:1%25E6%2599%2582%25E9%2596%2593%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258BPerlOS%253A%2520Yet%2520Another%2520Perl%2520Computer%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:takesako%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1NCSlhhaTdSYy1OZTh1MXQzQ1JwUmJrMlZPbW9wajVYckI4UTZKZTBfaGg2cnpBOWs9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "複数サービス構成でのフィーチャーフラグ導入設計",
+        "url": "https://zenn.dev/yasuakiomokawa/articles/14b996f741648f",
+        "author": "Yasuaki Omokawa",
+        "date": "Sun, 29 Nov 2026 07:03:40 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--btd0lpjm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A4%2587%25E6%2595%25B0%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%25E6%25A7%258B%25E6%2588%2590%25E3%2581%25A7%25E3%2581%25AE%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25BC%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC%25E3%2583%2595%25E3%2583%25A9%25E3%2582%25B0%25E5%25B0%258E%25E5%2585%25A5%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yasuaki%2520Omokawa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNmOTUyODI3YjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "パスキーは最強で美しいよ、正しく実装すればね",
-        "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-        "author": "Kanta Oikawa",
-        "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--JhdZGbSO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2591%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25BC%25E3%2581%25AF%25E6%259C%2580%25E5%25BC%25B7%25E3%2581%25A7%25E7%25BE%258E%25E3%2581%2597%25E3%2581%2584%25E3%2582%2588%25E3%2580%2581%25E6%25AD%25A3%25E3%2581%2597%25E3%2581%258F%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2599%25E3%2582%258C%25E3%2581%25B0%25E3%2581%25AD%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kanta%2520Oikawa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q5YjhiOTVlYjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道",
+        "url": "https://zenn.dev/yoss_k3/articles/138243d2bea924",
+        "author": "kyoochan",
+        "date": "Sun, 29 Nov 2026 03:00:05 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--TSYoQy0D--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ECS%2520on%2520EC2%25E3%2581%25AF%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%258C%25E9%259D%25A2%25E5%2580%2592%25E3%2581%25AA%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A0%25E3%2581%25A8%25E6%2580%259D%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25EF%25BC%259A%25E3%2583%25AC%25E3%2582%25AC%25E3%2582%25B7%25E3%2583%25BC%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E3%2583%25AA%25E3%2583%2597%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%2597%25E3%2581%25A6%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259F%25E4%25BD%25BF%25E3%2581%2584%25E9%2581%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kyoochan%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI4M2JiOGVkY2EuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
-        "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-        "author": "Kenichi Yoshida",
-        "date": "Fri, 27 Nov 2026 16:15:44 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--72Al507j--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258F%25A4%25E3%2581%2584%2520PHP%2520%252F%2520Laravel%2520%25E3%2581%25AE%25E8%2584%2586%25E5%25BC%25B1%25E6%2580%25A7%25E5%25AF%25BE%25E5%25BF%259C%25E3%2581%25AF%25E3%2580%2581Rector%2520%25E3%2581%25A8%2520AI%2520%25E3%2581%25A7%25E3%2581%25A0%25E3%2581%2584%25E3%2581%259F%25E3%2581%2584%25E7%25B0%25A1%25E5%258D%2598%25E3%2581%25AB%25E7%25B5%2582%25E3%2582%258F%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kenichi%2520Yoshida%2Cx_90%2Cy_121/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)",
+        "url": "https://zenn.dev/5x4x7/articles/d02753e9a6974d",
+        "author": "5x4x7",
+        "date": "Sun, 29 Nov 2026 02:14:27 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--nBdRB9QQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Proxmox%25E5%2586%2585%25E3%2581%25A7802.1X%25E3%2581%25AE%25E6%25A4%259C%25E8%25A8%25BC%25E3%2582%2592%25E5%25AE%258C%25E7%25B5%2590%25E3%2581%2595%25E3%2581%259B%25E3%2582%2588%25E3%2581%2586%2520%2528CML%252FWindows%2520VM%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:5x4x7%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZiNjM2M2NjYmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "Innovation Sandbox on AWS v1.4 がリリースされました！",
-        "url": "https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes",
-        "author": "Yuki Kitagawa",
-        "date": "Fri, 27 Nov 2026 06:44:56 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--7osW660O--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Innovation%2520Sandbox%2520on%2520AWS%2520v1.4%2520%25E3%2581%258C%25E3%2583%25AA%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25B9%25E3%2581%2595%25E3%2582%258C%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25EF%25BC%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Yuki%2520Kitagawa%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q0YzkwZGZlMzcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる",
+        "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try",
+        "author": "Takumi Saito",
+        "date": "Sun, 29 Nov 2026 01:20:29 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--Niq-pnrN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Kiro%25E3%2581%25A8%2520Lambda%2520MicroVMs%2520%25E3%2581%25A7%2520Software%2520Factory%2520%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25EF%25BC%2588%25E5%25AE%259F%25E8%25B7%25B5%25E7%25B7%25A8%25EF%25BC%2589%25EF%25BC%259AIssue%25E3%2581%258B%25E3%2582%2589...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Takumi%2520Saito%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRjNzYzZjc1MzAuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる",
-        "url": "https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error",
-        "author": "kokeshiM0chi",
-        "date": "Fri, 27 Nov 2026 04:40:24 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--Yaoa1H97--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Lean%25E3%2581%25A7%25E5%25AE%2589%25E5%2585%25A8%25E5%2588%25B6%25E7%25B4%2584%25E3%2582%2592%25E6%259B%25B8%25E3%2581%258F%25E3%2581%25A8%25E3%2580%2581%25E3%2583%258F%25E3%2582%25B6%25E3%2583%25BC%25E3%2583%2589%25E5%2580%2599%25E8%25A3%259C%25E3%2581%258C%25E3%2583%2593%25E3%2583%25AB%25E3%2583%2589%25E3%2582%25A8%25E3%2583%25A9%25E3%2583%25BC%25E3%2581%25A8%25E3%2581%2597%25E3%2581%25A6%25E8%25A6%258B%25E3%2581%25A4%25E3%2581%258B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kokeshiM0chi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzljNDQ2ZGMxOWIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
+        "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
+        "author": "Takumi Saito",
+        "date": "Sun, 29 Nov 2026 01:20:16 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--t5zEyah5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Kiro%25E3%2581%25A8%2520Lambda%2520MicroVMs%2520%25E3%2581%25A7%2520Software%2520Factory%2520%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25EF%25BC%2588%25E6%25BA%2596%25E5%2582%2599%25E7%25B7%25A8%25EF%25BC%2589%25EF%25BC%259AAWS%25E3%2581%25B8%25E3%2581%25AE%25E3%2583%2587%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25A4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Takumi%2520Saito%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRjNzYzZjc1MzAuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       }
     ],
     "github": [
       {
-        "name": "storytold/craft-anything",
-        "description": "Craft Anything: understand how any software works, and craft your own.",
-        "url": "https://github.com/storytold/craft-anything",
-        "stars": 45262,
+        "name": "Marvisak/VIctory",
+        "description": "An attempt at running GTA VI on PC",
+        "url": "https://github.com/Marvisak/VIctory",
+        "stars": 14416,
         "language": "Rust",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/76897702?v=4"
-      },
-      {
-        "name": "deepseek-ai/dsh-superagent-prototype",
-        "description": "Towards a More Autonomous Agent System",
-        "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-        "stars": 24785,
-        "language": "TypeScript",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4"
+        "owner_avatar": "https://avatars.githubusercontent.com/u/60314886?v=4"
       },
       {
         "name": "libracoder/kiri",
         "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
         "url": "https://github.com/libracoder/kiri",
-        "stars": 14212,
+        "stars": 14383,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/32944039?v=4"
-      },
-      {
-        "name": "Marvisak/VIctory",
-        "description": "An attempt at running GTA VI on PC",
-        "url": "https://github.com/Marvisak/VIctory",
-        "stars": 14177,
-        "language": "Rust",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/60314886?v=4"
       },
       {
         "name": "Minireel/HGhub",
         "description": "Plug-in media player",
         "url": "https://github.com/Minireel/HGhub",
-        "stars": 12329,
+        "stars": 12410,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/328980256?v=4"
       },
@@ -171,9 +158,25 @@
         "name": "janestreet/agent_skills",
         "description": "Agent skills",
         "url": "https://github.com/janestreet/agent_skills",
-        "stars": 12202,
+        "stars": 12310,
         "language": "",
         "owner_avatar": "https://avatars.githubusercontent.com/u/3384712?v=4"
+      },
+      {
+        "name": "erkamyaman/rust-anything",
+        "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "stars": 11614,
+        "language": "Rust",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4"
+      },
+      {
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+        "stars": 9578,
+        "language": "Rust",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/361337194?v=4"
       }
     ]
   }
