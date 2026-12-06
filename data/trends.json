@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T03:12:22Z"
+    "last_updated": "2026-12-06T02:52:20Z"
   },
   "trends": {
     "qiita": [
       {
         "title": "お前らが AI と書いた記事がクソつまらん理由。",
         "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689",
-        "likes": 295,
+        "likes": 308,
         "author": "haihaikazuma",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/758664/5b29cd1d19dbd01d38a5a22d19e6eb8606f305f3/large.png?1723287142",
         "tags": [
@@ -19,23 +19,9 @@
         "created_at": "2026-12-02T02:03:05+09:00"
       },
       {
-        "title": "手書きをやめた途端、ブログが全部AI臭くなったあなたへ！ マシにする方法教えます",
-        "url": "https://qiita.com/minorun365/items/faa50b7662b86e1df29c",
-        "likes": 161,
-        "author": "minorun365",
-        "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/1633856/c226bc34ac6c45a21f5e512d1c72a6f097494578/x_large.png?1699954976",
-        "tags": [
-          "AI",
-          "ClaudeCode",
-          "技術ブログ",
-          "文章術"
-        ],
-        "created_at": "2026-11-22T20:56:55+09:00"
-      },
-      {
         "title": "空気が重かったチームを、愚者のふりをして立て直した話",
         "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
-        "likes": 159,
+        "likes": 229,
         "author": "shouheitakai",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/484269/f79dcc1f01eb335d34a3d49a8cc6cde593e35fa6/x_large.png?1733210031",
         "tags": [
@@ -49,7 +35,7 @@
       {
         "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全",
         "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
-        "likes": 153,
+        "likes": 157,
         "author": "kikuziro",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/2933489/profile-images/1792993567",
         "tags": [
@@ -63,7 +49,7 @@
       {
         "title": "Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
         "url": "https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b",
-        "likes": 124,
+        "likes": 126,
         "author": "Shiro_Shihi",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3194191/profile-images/1764477388",
         "tags": [
@@ -73,6 +59,20 @@
           "技術選定"
         ],
         "created_at": "2026-11-29T16:48:28+09:00"
+      },
+      {
+        "title": "そろそろ Active Directory は終わりにしようか",
+        "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
+        "likes": 119,
+        "author": "murasamelabo",
+        "avatar_url": "https://avatars1.githubusercontent.com/u/35388078?v=4",
+        "tags": [
+          "ActiveDirectory",
+          "identity",
+          "Security",
+          "AdventCalender2026"
+        ],
+        "created_at": "2026-12-04T17:35:58+09:00"
       },
       {
         "title": "AI使いすぎてアホになってないか心配だった私の振り返り",
@@ -91,46 +91,46 @@
     ],
     "zenn": [
       {
+        "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+        "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+        "author": "いまいまい",
+        "date": "Sat, 05 Dec 2026 02:59:20 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--RCj6n17m--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Functional%2520Vertical%2520Slice%2520Architecture%2520%25E3%2581%25A8%25E3%2581%2584%25E3%2581%2586%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25A8%25E3%2583%25B3%25E3%2583%2589%25E3%2582%25A2%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%2586%25E3%2582%25AF%25E3%2583%2581%25E3%2583%25A3%25E3%2581%25AE%25E3%2581%2599%25E3%2581%2599%25E3%2582%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2584%25E3%2581%25BE%25E3%2581%2584%25E3%2581%25BE%25E3%2581%2584%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3ZmZmMTI1ODguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "Skill / MCP と計測でたわむれる",
+        "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+        "author": "RyuSA",
+        "date": "Sat, 05 Dec 2026 01:00:16 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--yM1id0F_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Skill%2520%252F%2520MCP%2520%25E3%2581%25A8%25E8%25A8%2588%25E6%25B8%25AC%25E3%2581%25A7%25E3%2581%259F%25E3%2582%258F%25E3%2582%2580%25E3%2582%258C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:RyuSA%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1OTIyZmJmYTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Google%2520Cloud%2520Japan%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QzOTQ0YTZmMTQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "自分で作ったものをやめた話",
+        "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+        "author": "kenshiro",
+        "date": "Fri, 04 Dec 2026 23:00:06 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--872Kv79t--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2582%25E3%2581%25AE%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kenshiro%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiM2M1MjhkNjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:GENDA%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg2Y2FkOWYzZWMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "Claude Code のサブスクリプションで e2e を動かす",
+        "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+        "author": "tsuemura",
+        "date": "Fri, 04 Dec 2026 15:53:37 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--bkkAnf8p--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E3%2582%25B5%25E3%2583%2596%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%2597%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2581%25A7%2520e2e%2520%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:tsuemura%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VlOWMzMWRhODMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Ubie%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBmODE5ZWI4YjguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "脆弱性判断AI Agentのおかげで安眠できる",
+        "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+        "author": "どらやき",
+        "date": "Fri, 04 Dec 2026 14:58:57 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--VB-VqcdD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2584%2586%25E5%25BC%25B1%25E6%2580%25A7%25E5%2588%25A4%25E6%2596%25ADAI%2520Agent%25E3%2581%25AE%25E3%2581%258A%25E3%2581%258B%25E3%2581%2592%25E3%2581%25A7%25E5%25AE%2589%25E7%259C%25A0%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%25A9%25E3%2582%2589%25E3%2582%2584%25E3%2581%258D%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0OTU3ZTVkYWIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:wwwave%2527s%2520Techblog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJhOGZiMDg3OTYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
         "title": "コーディングエージェントのハーネスは自作せよ（このように）",
         "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
         "author": "隅田 敦",
         "date": "Fri, 04 Dec 2026 12:03:52 GMT",
         "image_url": "https://res.cloudinary.com/zenn/image/upload/s--2ZovuoAI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AF%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%259B%25E3%2582%2588%25EF%25BC%2588%25E3%2581%2593%25E3%2581%25AE%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E9%259A%2585%25E7%2594%25B0%2520%25E6%2595%25A6%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NjOTE1NmJhMjEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Finatext%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M3NTNhOGJlZDkuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした",
-        "url": "https://zenn.dev/fusic/articles/36d293c5202806",
-        "author": "Nagano",
-        "date": "Fri, 04 Dec 2026 00:06:50 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--2yqvj-fu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GitHub%2520Actions%2520%25E3%2581%25AE%2520cron%2520%25E3%2581%258C7%25E6%2599%2582%25E9%2596%2593%25E9%2581%2585%25E3%2582%258C%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7Cloudflare%2520Workers%2520%25E3%2581%258B%25E3%2582%2589%25E8%25B5%25B7%25E5%258B%2595%25E3%2581%2599%25E3%2582%258B%25E3%2582%2588...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Nagano%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNhNDgxMzQ3YjkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Fusic%2520%25E6%258A%2580%25E8%25A1%2593%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAxODI2Yjk0MmIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
-        "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
-        "author": "isosea",
-        "date": "Fri, 04 Dec 2026 00:00:13 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--wY-JaSSc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25A8%25E3%2583%25B3%25E3%2583%2589%25E3%2583%25AA%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%25B9%25E3%2581%25AE%25E3%2581%25A4%25E3%2581%25BE%25E3%2581%259A%25E3%2581%258D%25E3%2581%258B%25E3%2582%2589%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%25E3%2580%2581AI%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AE%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:isosea%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzEzYjhhODE4MTUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Hacobell%2520Developers%2520...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VmMzY1ZTZhOGQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
-        "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
-        "author": "Shun",
-        "date": "Thu, 03 Dec 2026 22:04:22 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--9yRlLTte--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2585%25A8%25E7%25A4%25BE%25E3%2581%25AE%25E3%2582%25BC%25E3%2583%25AD%25E3%2583%2588%25E3%2583%25A9%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25AD%25E3%2582%25B7%25E3%2581%25A8SSL%2520VPN%25E3%2582%2592Cloudflare%2520One%25EF%25BC%2588Cloudflare%2520Zero%2520Trus...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Shun%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UzY2IwNWVmMTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:MIXI%2520DEVELOPERS%2520Tech...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0NTI2OTFmZjIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
-        "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
-        "author": "ntk",
-        "date": "Thu, 03 Dec 2026 22:00:07 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--fvi9ceRd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Pod%2520%25E3%2581%25AE%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25AA%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%2584%25E3%2581%25A6%25E3%2581%25AF%2520requests%2520%253D%2520limits%2520%25E3%2581%25AB%25E3%2581%2597%25E3%2582%258D%25E3%2581%25A3%25E3%2581%25A6%25E5%2581%2589%25E3%2581%2584%25E4%25BA%25BA%25E3%2581%258C%25E8%25A8%2580%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ntk%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I0MmZiYzVlOTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "マンションの屋上にStarlinkを置かせてもらった話",
-        "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-        "author": "おうこだ",
-        "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--os9IxCMg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%259E%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2581%25AE%25E5%25B1%258B%25E4%25B8%258A%25E3%2581%25ABStarlink%25E3%2582%2592%25E7%25BD%25AE%25E3%2581%258B%25E3%2581%259B%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258A%25E3%2581%2586%25E3%2581%2593%25E3%2581%25A0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIyMDFhOTA1NWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       }
     ],
     "github": [
@@ -138,7 +138,7 @@
         "name": "erkamyaman/rust-anything",
         "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
         "url": "https://github.com/erkamyaman/rust-anything",
-        "stars": 14063,
+        "stars": 14423,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4"
       },
@@ -146,15 +146,23 @@
         "name": "ersinkoc/phonebox",
         "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
         "url": "https://github.com/ersinkoc/phonebox",
-        "stars": 12038,
+        "stars": 12505,
         "language": "JavaScript",
         "owner_avatar": "https://avatars.githubusercontent.com/u/408479?v=4"
+      },
+      {
+        "name": "wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "url": "https://github.com/wrong-nebula/forma",
+        "stars": 9945,
+        "language": "Rust",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4"
       },
       {
         "name": "huami1314/GestaltX",
         "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
         "url": "https://github.com/huami1314/GestaltX",
-        "stars": 9319,
+        "stars": 9351,
         "language": "Swift",
         "owner_avatar": "https://avatars.githubusercontent.com/u/99124359?v=4"
       },
@@ -162,23 +170,15 @@
         "name": "4lwayz/portwatch-vi",
         "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
         "url": "https://github.com/4lwayz/portwatch-vi",
-        "stars": 8464,
+        "stars": 8570,
         "language": "JavaScript",
         "owner_avatar": "https://avatars.githubusercontent.com/u/359682649?v=4"
-      },
-      {
-        "name": "wrong-nebula/forma",
-        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-        "url": "https://github.com/wrong-nebula/forma",
-        "stars": 7906,
-        "language": "Rust",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4"
       },
       {
         "name": "Hut-hzf/ung220z-tool",
         "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
         "url": "https://github.com/Hut-hzf/ung220z-tool",
-        "stars": 7283,
+        "stars": 7389,
         "language": "Python",
         "owner_avatar": "https://avatars.githubusercontent.com/u/192405006?v=4"
       }
