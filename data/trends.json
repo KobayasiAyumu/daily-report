@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T07:20:20Z"
+    "last_updated": "2026-12-09T06:15:40Z"
   },
   "trends": {
     "qiita": [
       {
         "title": "お前らが AI と書いた記事がクソつまらん理由。",
         "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689",
-        "likes": 331,
+        "likes": 471,
         "author": "haihaikazuma",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/758664/5b29cd1d19dbd01d38a5a22d19e6eb8606f305f3/large.png?1723287142",
         "tags": [
@@ -21,9 +21,9 @@
       {
         "title": "空気が重かったチームを、愚者のふりをして立て直した話",
         "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
-        "likes": 274,
+        "likes": 328,
         "author": "shouheitakai",
-        "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/484269/f79dcc1f01eb335d34a3d49a8cc6cde593e35fa6/x_large.png?1733210031",
+        "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/484269/profile-images/1796758600",
         "tags": [
           "リーダーシップ",
           "チームビルディング",
@@ -35,7 +35,7 @@
       {
         "title": "そろそろ Active Directory は終わりにしようか",
         "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
-        "likes": 177,
+        "likes": 192,
         "author": "murasamelabo",
         "avatar_url": "https://avatars1.githubusercontent.com/u/35388078?v=4",
         "tags": [
@@ -49,7 +49,7 @@
       {
         "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全",
         "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
-        "likes": 161,
+        "likes": 176,
         "author": "kikuziro",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/2933489/profile-images/1792993567",
         "tags": [
@@ -63,7 +63,7 @@
       {
         "title": "Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
         "url": "https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b",
-        "likes": 130,
+        "likes": 140,
         "author": "Shiro_Shihi",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3194191/profile-images/1764477388",
         "tags": [
@@ -77,7 +77,7 @@
       {
         "title": "AI使いすぎてアホになってないか心配だった私の振り返り",
         "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8",
-        "likes": 103,
+        "likes": 112,
         "author": "WdknWdkn",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/215128/cd71934f318b00f0dd4957b5850bc980c92104ed/x_large.png?1638755863",
         "tags": [
@@ -91,46 +91,46 @@
     ],
     "zenn": [
       {
-        "title": "SOC2レポート取得にまつわるあれこれ",
-        "url": "https://zenn.dev/eugenek9969/articles/829a7441120ab6",
-        "author": "eugene.k",
-        "date": "Mon, 07 Dec 2026 16:16:50 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--CuJZulfo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SOC2%25E3%2583%25AC%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2588%25E5%258F%2596%25E5%25BE%2597%25E3%2581%25AB%25E3%2581%25BE%25E3%2581%25A4%25E3%2582%258F%25E3%2582%258B%25E3%2581%2582%25E3%2582%258C%25E3%2581%2593%25E3%2582%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:eugene.k%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VmMDVlZjY4MGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+        "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+        "author": "j5ik2o",
+        "date": "Wed, 09 Dec 2026 03:14:57 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--XBUc-a0L--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Quint%25E3%2581%25A8Lean%25E3%2581%25A7%25E7%2594%259F%25E6%2588%2590%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2592%25E6%25B1%25BA%25E5%25AE%259A%25E8%25AB%2596%25E7%259A%2584%25E3%2581%25AB%25E5%258F%258E%25E6%259D%259F%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E6%2596%25B9%25E6%25B3%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:j5ik2o%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg1ZWRhZjJhNzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "僕の考える最強の競馬AI",
-        "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
-        "author": "pegion_HOLE",
-        "date": "Mon, 07 Dec 2026 15:33:08 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--12P9cDbD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2583%2595%25E3%2581%25AE%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%25E6%259C%2580%25E5%25BC%25B7%25E3%2581%25AE%25E7%25AB%25B6%25E9%25A6%25ACAI%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:pegion_HOLE%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzEzZWUwMzc3ZjEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと",
+        "url": "https://zenn.dev/herobushi/articles/bf39dff1d07e9c",
+        "author": "山本雄士-ジョージ",
+        "date": "Wed, 09 Dec 2026 01:43:28 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--FE42wgvM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%25AC%25E7%2595%25AA%25E3%2581%25A7Databricks%25E3%2581%25AELakebase%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%25E5%2589%258D%25E3%2581%25AB%25E3%2580%2581%25E7%259F%25A5%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258A%25E3%2581%258D%25E3%2581%259F%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F5%25E3%2581%25A4%25E3%2581%25AE%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25B1%25B1%25E6%259C%25AC%25E9%259B%2584%25E5%25A3%25AB-%25E3%2582%25B8%25E3%2583%25A7%25E3%2583%25BC%25E3%2582%25B8%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E3NmQ4NjQ5ZDUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "Laravel RustでHello Worldを表示するまでに詰まった4つのこと",
-        "url": "https://zenn.dev/ait/articles/laravel-rust-hello-world-pitfalls",
-        "author": "aito",
-        "date": "Mon, 07 Dec 2026 14:15:15 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--5mbE-7lx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Laravel%2520Rust%25E3%2581%25A7Hello%2520World%25E3%2582%2592%25E8%25A1%25A8%25E7%25A4%25BA%25E3%2581%2599%25E3%2582%258B%25E3%2581%25BE%25E3%2581%25A7%25E3%2581%25AB%25E8%25A9%25B0%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F4%25E3%2581%25A4%25E3%2581%25AE%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:aito%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZlNzFlNDU3YjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "TLA+とTLC入門：順番によって起きるバグを形式検証で発見する",
+        "url": "https://zenn.dev/polysoft/articles/613da360ca673c",
+        "author": "poly_soft",
+        "date": "Tue, 08 Dec 2026 23:00:06 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--pjnMpIKQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TLA%252B%25E3%2581%25A8TLC%25E5%2585%25A5%25E9%2596%2580%25EF%25BC%259A%25E9%25A0%2586%25E7%2595%25AA%25E3%2581%25AB%25E3%2582%2588%25E3%2581%25A3%25E3%2581%25A6%25E8%25B5%25B7%25E3%2581%258D%25E3%2582%258B%25E3%2583%2590%25E3%2582%25B0%25E3%2582%2592%25E5%25BD%25A2%25E5%25BC%258F%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%25A7%25E7%2599%25BA%25E8%25A6%258B%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:poly_soft%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MwMjkwYzY0OGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-        "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-        "author": "ハルミ",
-        "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--fDqT3tE2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%2597%25E3%2581%259FOSS%25E3%2581%258C%25E3%2580%2581%25E7%259F%25A5%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2581%2586%25E3%2581%25A1%25E3%2581%25ABOpenAI%25E3%2581%25AE%25E7%25A0%2594%25E7%25A9%25B6%25E8%25AB%2596%25E6%2596%2587%25E3%2581%25A7%25E4%25BD%25BF%25E3%2582%258F%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%258F%25E3%2583%25AB%25E3%2583%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk3MjJkZGRjYjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "最近の自分の開発スタイルについて",
+        "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+        "author": "nkpoid",
+        "date": "Tue, 08 Dec 2026 12:53:09 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--sVZa99PR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%2580%25E8%25BF%2591%25E3%2581%25AE%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25AB%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%2584%25E3%2581%25A6%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nkpoid%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RjMDM0MWI3ZDYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "ハーネスエンジニアリングの定義を知っておこう",
-        "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-        "author": "隅田 敦",
-        "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--yQIvrLEX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%25AE%25E5%25AE%259A%25E7%25BE%25A9%25E3%2582%2592%25E7%259F%25A5%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258A%25E3%2581%2593%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E9%259A%2585%25E7%2594%25B0%2520%25E6%2595%25A6%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NjOTE1NmJhMjEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Finatext%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M3NTNhOGJlZDkuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか",
+        "url": "https://zenn.dev/onepiece/articles/e4d9405556825a",
+        "author": "高穎",
+        "date": "Tue, 08 Dec 2026 11:37:51 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--vRfDbyMz--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%258B%259B%25E5%25BE%2585%25E3%2583%25A1%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AB%25E3%2580%2581%25E3%2581%25AA%25E3%2581%259C%25E5%25A4%25A7%25E9%2598%25AA%25E3%2581%25AE%25E8%25A9%25B1%25E3%2581%258C%25EF%25BC%259F%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABAI%25E3%2581%25A8%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589AI%25E3%2581%25AE%25E3%2580%258CAI-Team%25E3%2580%258D%25E3%2581%25AF%25E6%25B0%2597%25E3%2581%25A5%25E3%2581%258F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%25AB%2598%25E7%25A9%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U3MDkyMjVjNTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "Laravel Rustの開発生産性を検証していたら、本家のコンパイル性能を改善することになった",
-        "url": "https://zenn.dev/shm_7ec/articles/laravel-rust-compile-time",
-        "author": "shm",
-        "date": "Mon, 07 Dec 2026 11:13:34 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--Alwemejv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Laravel%2520Rust%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E7%2594%259F%25E7%2594%25A3%25E6%2580%25A7%25E3%2582%2592%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%259C%25AC%25E5%25AE%25B6%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2591%25E3%2582%25A4%25E3%2583%25AB%25E6%2580%25A7%25E8%2583%25BD%25E3%2582%2592%25E6%2594%25B9%25E5%2596%2584%25E3%2581%2599%25E3%2582%258B%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:shm%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2YjgxMGIwMjEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話",
+        "url": "https://zenn.dev/rentio/articles/ruby4-memory-take-two",
+        "author": "Rentio Tech Blog",
+        "date": "Tue, 08 Dec 2026 08:49:22 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--BvapJ17h--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Ruby%25204%2520%25E3%2581%25A7%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25AA%25E3%2581%258C%25E5%25A2%2597%25E3%2581%2588%25E7%25B6%259A%25E3%2581%2591%25E3%2581%25A6%25E4%25B8%2580%25E5%25BA%25A6%25E6%2588%25BB%25E3%2581%2597%25E3%2581%259F%25E3%2581%2591%25E3%2581%25A9%25E3%2580%25814.0.10%2520%25E3%2581%25A7%25E4%25B8%258A%25E3%2581%2592%25E7%259B%25B4%25E3%2581%259B%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Rentio%2520Tech%2520Blog%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRlMzkyOWE1MjkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       }
     ],
     "github": [
@@ -138,15 +138,15 @@
         "name": "erkamyaman/rust-anything",
         "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
         "url": "https://github.com/erkamyaman/rust-anything",
-        "stars": 15035,
+        "stars": 15398,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4"
       },
       {
         "name": "wrong-nebula/sculta",
-        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "url": "https://github.com/wrong-nebula/sculta",
-        "stars": 13140,
+        "stars": 14287,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4"
       },
@@ -154,31 +154,31 @@
         "name": "larpcity/larp",
         "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
         "url": "https://github.com/larpcity/larp",
-        "stars": 9992,
+        "stars": 12574,
         "language": "HLSL",
         "owner_avatar": "https://avatars.githubusercontent.com/u/365798485?v=4"
-      },
-      {
-        "name": "huami1314/GestaltX",
-        "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-        "url": "https://github.com/huami1314/GestaltX",
-        "stars": 9432,
-        "language": "Swift",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/99124359?v=4"
       },
       {
         "name": "4lwayz/portwatch-vi",
         "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
         "url": "https://github.com/4lwayz/portwatch-vi",
-        "stars": 8861,
+        "stars": 8957,
         "language": "JavaScript",
         "owner_avatar": "https://avatars.githubusercontent.com/u/359682649?v=4"
+      },
+      {
+        "name": "microsoft/FreeHand",
+        "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+        "url": "https://github.com/microsoft/FreeHand",
+        "stars": 8585,
+        "language": "Python",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4"
       },
       {
         "name": "nvdriver/nvdriver",
         "description": null,
         "url": "https://github.com/nvdriver/nvdriver",
-        "stars": 7631,
+        "stars": 7759,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/364642596?v=4"
       }
