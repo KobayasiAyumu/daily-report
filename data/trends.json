@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T09:44:53Z"
+    "last_updated": "2026-12-15T15:50:37Z"
   },
   "trends": {
     "qiita": [
       {
         "title": "空気が重かったチームを、愚者のふりをして立て直した話",
         "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
-        "likes": 382,
+        "likes": 384,
         "author": "shouheitakai",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/484269/profile-images/1796758600",
         "tags": [
@@ -21,7 +21,7 @@
       {
         "title": "そろそろ Active Directory は終わりにしようか",
         "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
-        "likes": 207,
+        "likes": 211,
         "author": "murasamelabo",
         "avatar_url": "https://avatars1.githubusercontent.com/u/35388078?v=4",
         "tags": [
@@ -35,7 +35,7 @@
       {
         "title": "徳丸本第3版発刊のお知らせ",
         "url": "https://qiita.com/ockeghem/items/4299d694903a32296018",
-        "likes": 145,
+        "likes": 146,
         "author": "ockeghem",
         "avatar_url": "https://qiita-image-store.s3.amazonaws.com/0/22718/profile-images/1473683634",
         "tags": [
@@ -47,7 +47,7 @@
       {
         "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
         "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
-        "likes": 132,
+        "likes": 134,
         "author": "tamura__246",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/43869/profile-images/1571298058",
         "tags": [
@@ -74,7 +74,7 @@
       {
         "title": "【15選】こんなGitはやだ、引き継ぎで出会ったら白目をむくやつ",
         "url": "https://qiita.com/sapi_kawahara/items/f51d16b001651ccdbdbf",
-        "likes": 91,
+        "likes": 93,
         "author": "sapi_kawahara",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/77441/5ac906cd7aa8abc1c8123223aa6be4481d29c98d/large.png?1763001426",
         "tags": [
@@ -86,46 +86,46 @@
     ],
     "zenn": [
       {
-        "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
-        "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
-        "author": "mima_ita",
-        "date": "Sun, 13 Dec 2026 15:00:36 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--DyrpofTA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%2582%25E3%2581%25AA%25E3%2581%259F%25E3%2581%25AE%25E3%2581%258A%25E3%2581%25A3%25E3%2581%2597%25E3%2582%2583%25E3%2582%258B%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25A9%25E3%2581%25AE%25E6%2589%258B%25E6%25B3%2595%25E3%2581%25AE%25E3%2581%2593%25E3%2581%25A8%25E3%2581%258B%25E3%2581%2597%25E3%2582%2589%2528%25E4%25BB%25A4%25E5%2592%258C%25E7%2589%2588%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:mima_ita%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pjcDFUQmpUT3lBUnl4aHM3aVk1MEg2b0JZZ3FrRzFjTTZVblJMPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+        "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+        "author": "calloc134",
+        "date": "Tue, 15 Dec 2026 10:41:22 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--KVYkYBq4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:useEffect%2520%25E3%2581%25AF%25E7%25B5%258C%25E9%25A8%2593%25E5%2589%2587%25E3%2581%25AB%25E9%25A0%25BC%25E3%2582%2589%25E3%2581%259A%25E3%2580%258C%25E5%25A4%2596%25E9%2583%25A8%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2581%25A8%25E3%2581%25AE%25E3%2582%2584%25E3%2582%258A%25E5%258F%2596%25E3%2582%258A%25E3%2581%25AE%25E3%2583%2591%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%25E3%2580%258D%25E3%2581%25AB%25E5%25BF%259C%25E3%2581%2598%25E3%2581%25A6%25E4%25BD%25BF%25E3%2581%258A%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:calloc134%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM0MGU4NGU1YjEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "画像版Jev試してみた【imajev】",
-        "url": "https://zenn.dev/safie_inc/articles/e5c62da0b92006",
-        "author": "n_kashiwagi",
-        "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--FqlZHH1N--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2594%25BB%25E5%2583%258F%25E7%2589%2588Jev%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25E3%2580%2590imajev%25E3%2580%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:n_kashiwagi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FiNDcxZDczYjYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BB%25E3%2583%25BC%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25BC%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvbi5wbmc=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長",
+        "url": "https://zenn.dev/wn_engineering/articles/860ac6c7c92239",
+        "author": "高良(Takara)",
+        "date": "Tue, 15 Dec 2026 04:00:06 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--zg4Q3BME--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2596%25B0%25E5%258D%2592%25E3%2581%25A7QA%25E3%2583%2581%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%25AB%25E9%2585%258D%25E5%25B1%259E%25E3%2581%2595%25E3%2582%258CQA%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25A7%25E5%25BE%2597%25E3%2582%2589%25E3%2582%258C%25E3%2581%259F%25E5%25AD%25A6%25E3%2581%25B3%25E3%2581%25A8%25E6%2588%2590%25E9%2595%25B7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E9%25AB%2598%25E8%2589%25AF%2528Takara%2529%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE3MzZjZWRmZjIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:WealthNavi%2520Engineeri...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSmZBRHY3YVRWNTVXTUw0U01BcFRiYlJDY3dqeDhCRHpfbmpYeE9SZlktS283WXpRPXMyNTAtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
-        "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-        "author": "yana-gi",
-        "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--QcfTS4Ns--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2580%25B1%25E6%2598%258E%25E3%2581%2591%25E3%2581%25AB%25E5%2587%25BA%25E5%258B%25A4%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581CI%2520%25E3%2581%25AE%2520LLM%2520%25E6%2596%2599%25E9%2587%2591%25E3%2581%258C%252015%2520%25E4%25B8%2587%25E5%2586%2586%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yana-gi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U1MDU4MGVlNDguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:TimeTree%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkZDA2NTUxNTkuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "プレゼンテーションの自己紹介に意図を持たせる",
+        "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+        "author": "munetoshi",
+        "date": "Tue, 15 Dec 2026 03:00:09 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--5MfU81QI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25BC%25E3%2583%25B3%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2581%25AE%25E8%2587%25AA%25E5%25B7%25B1%25E7%25B4%25B9%25E4%25BB%258B%25E3%2581%25AB%25E6%2584%258F%25E5%259B%25B3%25E3%2582%2592%25E6%258C%2581%25E3%2581%259F%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:munetoshi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E4MWZhOWNhZmYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2583%258A%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B8%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg0Y2YyMGQ1YTEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "リグレッションテストほぼ自動化したやで (^_^)v",
-        "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-        "author": "亀井亮介@カウシェ",
-        "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--VlxuPSlX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AA%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25BB%25E3%2581%25BC%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%25E3%2581%2597%25E3%2581%259F%25E3%2582%2584%25E3%2581%25A7%2520%2528%255E_%255E%2529v%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E4%25BA%2580%25E4%25BA%2595%25E4%25BA%25AE%25E4%25BB%258B%2540%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0YzgwYTVkNzEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0lRSHcyTGhTUVIwd2tHMU5fdURSSnNGQjNkUFljMkFaRnJhd1UySFRkTU00TGxxSUE9czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る",
+        "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2",
+        "author": "タカシ",
+        "date": "Mon, 14 Dec 2026 23:05:50 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--_jgDhEno--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Playwright%2520%25E3%2581%25A7%25E6%2593%258D%25E4%25BD%259C%25E3%2583%259E%25E3%2583%258B%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E7%2594%259F%25E6%2588%2590%25E3%2581%2599%25E3%2582%258B%2520%25282%252F3%2529%2520%25E2%2580%2594%2520%25E5%25AE%259F%25E8%25A3%2585%25E7%25B7%25A8%25EF%25BC%259A1%2520%25E3%2581%25A4%25E3%2581%25AE%25E5%2586%2585%25E5%25AE%25B9%25E5%25AE%259A%25E7%25BE%25A9%25E3%2581%258B%25E3%2582%2589%25E3%2583%2598%25E3%2583%25AB%25E3%2583%2597%25E3%2583%25BBMark...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BF%25E3%2582%25AB%25E3%2582%25B7%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNFVrcjBsNS12cTB1VFlTZnFvdUt6QklsaGNTM2o5cmtCT1VWMjM9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
-        "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
-        "author": "kazunori279",
-        "date": "Sun, 13 Dec 2026 03:33:01 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--uN2lmiPd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Antigravity%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%2583%25E3%2581%25ABLean%25E3%2581%25AE%25E5%25BD%25A2%25E5%25BC%258F%25E6%25A4%259C%25E8%25A8%25BC%25E3%2582%2592%25E5%25B0%258E%25E5%2585%25A5%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kazunori279%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1OTIyZmJmYTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Google%2520Cloud%2520Japan%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FDTlBFdV8tTnZtakxnWXZjNFF5cXU0azRyYllUSzRSdXdiX2xTajdJWXdGU013PXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?",
+        "url": "https://zenn.dev/foxtail88/articles/what-is-new-cgo",
+        "author": "tenkoh",
+        "date": "Mon, 14 Dec 2026 15:07:49 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--6sBDplZq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Go1.28%25E3%2581%25A7%25E5%25AE%259F%25E9%25A8%2593%25E7%259A%2584%25E3%2581%25AB%25E5%25B0%258E%25E5%2585%25A5%25E4%25BA%2588%25E5%25AE%259A%25E3%2581%25AEC%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%2581%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%25B3%25E4%25B8%258D%25E8%25A6%2581%25E3%2581%25AAcgo%25E3%2581%25A8%25E3%2581%25AF%253F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tenkoh%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkxZjIzZDE4NGMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
-        "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-        "author": "zundamon_IT",
-        "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--fLTahsSL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2583%2585%25E5%25A0%25B1%25E6%25BC%258F%25E6%25B4%25A9%25E3%2581%25AE%25E5%25A4%259A%25E3%2581%258F%25E3%2581%25AF%25E3%2580%258C%25E8%25AA%258D%25E5%258F%25AF%25E3%2580%258D%25E3%2581%25AE%25E6%259B%25B8%25E3%2581%258D%25E5%25BF%2598%25E3%2582%258C%25EF%25BC%259F%2520%25E2%2594%2580%25E2%2594%2580%2520Azure%2520%25E3%2582%2584%2520AWS%2520%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E9%2598%25B2%25E3%2581%2592%25E3%2582%258B%25E3%2581%258B%25E3%2582%2592%25E8%25AA%25BF%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:zundamon_IT%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJlZWI5ZWM4YzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Unity 6.6 Content Directories でアセット基盤を組んで分かった、うまくハマった点と課題に感じた点",
+        "url": "https://zenn.dev/watabe_h/articles/unity-content-directories-asset",
+        "author": "わたべ",
+        "date": "Mon, 14 Dec 2026 15:04:42 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--1lMq0xIS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Unity%25206.6%2520Content%2520Directories%2520%25E3%2581%25A7%25E3%2582%25A2%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E5%259F%25BA%25E7%259B%25A4%25E3%2582%2592%25E7%25B5%2584%25E3%2582%2593%25E3%2581%25A7%25E5%2588%2586%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2580%2581%25E3%2581%2586%25E3%2581%25BE%25E3%2581%258F%25E3%2583%258F%25E3%2583%259E%25E3%2581%25A3%25E3%2581%259F%25E7%2582%25B9%25E3%2581%25A8%25E8%25AA%25B2%25E9%25A1%258C...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258F%25E3%2581%259F%25E3%2581%25B9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzliYjI2MjBjNDIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       }
     ],
     "github": [
@@ -133,7 +133,7 @@
         "name": "wrong-nebula/sculta",
         "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "url": "https://github.com/wrong-nebula/sculta",
-        "stars": 24834,
+        "stars": 27749,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4"
       },
@@ -141,7 +141,7 @@
         "name": "larpcity/larp",
         "description": "LarpCity main repository.",
         "url": "https://github.com/larpcity/larp",
-        "stars": 16837,
+        "stars": 17097,
         "language": "HLSL",
         "owner_avatar": "https://avatars.githubusercontent.com/u/365798485?v=4"
       },
@@ -149,7 +149,7 @@
         "name": "erkamyaman/rust-anything",
         "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
         "url": "https://github.com/erkamyaman/rust-anything",
-        "stars": 16624,
+        "stars": 16871,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4"
       },
@@ -157,7 +157,7 @@
         "name": "tiann/iDroid",
         "description": "Open an app. You're in iOS.",
         "url": "https://github.com/tiann/iDroid",
-        "stars": 12204,
+        "stars": 13743,
         "language": "C++",
         "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4"
       },
@@ -165,17 +165,17 @@
         "name": "microsoft/FreeHand",
         "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
         "url": "https://github.com/microsoft/FreeHand",
-        "stars": 11564,
+        "stars": 12145,
         "language": "Python",
         "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4"
       },
       {
-        "name": "4lwayz/portwatch-vi",
-        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-        "url": "https://github.com/4lwayz/portwatch-vi",
-        "stars": 9213,
-        "language": "JavaScript",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/359682649?v=4"
+        "name": "skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "url": "https://github.com/skuza-oss/vodka",
+        "stars": 10959,
+        "language": "HLSL",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/343916803?v=4"
       }
     ]
   }
