@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-12-20T00:17:00Z"
+    "last_updated": "2026-12-21T00:50:41Z"
   },
   "trends": {
     "qiita": [
       {
         "title": "確信した。「日本人はAIに対する考え方を間違えている」",
         "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
-        "likes": 360,
+        "likes": 362,
         "author": "stella44",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/4541732/bed1f8268582a5c2661cabe3cd5c244b1b24932d/x_large.png?1796175285",
         "tags": [
@@ -21,7 +21,7 @@
       {
         "title": "徳丸本第3版発刊のお知らせ",
         "url": "https://qiita.com/ockeghem/items/4299d694903a32296018",
-        "likes": 172,
+        "likes": 173,
         "author": "ockeghem",
         "avatar_url": "https://qiita-image-store.s3.amazonaws.com/0/22718/profile-images/1473683634",
         "tags": [
@@ -31,22 +31,9 @@
         "created_at": "2026-12-08T16:13:03+09:00"
       },
       {
-        "title": "技術力という枷にハマった学生エンジニアへ",
-        "url": "https://qiita.com/Inlet-back/items/b1384c396ce80add81a1",
-        "likes": 125,
-        "author": "Inlet-back",
-        "avatar_url": "https://avatars.githubusercontent.com/u/132348270?v=4",
-        "tags": [
-          "ポエム",
-          "学生エンジニア",
-          "エンジニア"
-        ],
-        "created_at": "2026-12-07T21:18:23+09:00"
-      },
-      {
         "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
         "url": "https://qiita.com/john-Q/items/819c3c343439caf19cc0",
-        "likes": 84,
+        "likes": 86,
         "author": "john-Q",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/671490/3fea80af83a086ce2a568b83e4d9689dfbe5b9fb/x_large.png?1594375788",
         "tags": [
@@ -58,32 +45,65 @@
         "created_at": "2026-12-15T08:25:18+09:00"
       },
       {
-        "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない",
-        "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
-        "likes": 81,
-        "author": "yuyanz",
-        "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/248327/profile-images/1775041385",
+        "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱",
+        "url": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8",
+        "likes": 83,
+        "author": "Sabakan0123",
+        "avatar_url": "https://avatars.githubusercontent.com/u/183677506?v=4",
         "tags": [
-          "AI",
-          "Microsoft",
-          "MicrosoftCopilot",
-          "copilot"
+          "脅威インテリジェンス",
+          "脅威分析"
         ],
-        "created_at": "2026-12-07T23:44:59+09:00"
+        "created_at": "2026-12-14T23:27:57+09:00"
       },
       {
         "title": "今すぐLeanを使ってください",
         "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
-        "likes": 80,
+        "likes": 82,
         "author": "grandchildrice",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/243995/81fd603648e71577438434ec1b0a0d3a14404885/large.png?1796602344",
         "tags": [
           "lean4"
         ],
         "created_at": "2026-12-16T13:21:51+09:00"
+      },
+      {
+        "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
+        "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
+        "likes": 80,
+        "author": "kakunin_san",
+        "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/4545668/e5fd65a3186e96c277702309d78a3f0c87e5109c/x_large.png?1797149057",
+        "tags": [
+          "Network",
+          "Security",
+          "インフラ",
+          "Windows"
+        ],
+        "created_at": "2026-12-13T16:56:12+09:00"
       }
     ],
     "zenn": [
+      {
+        "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+        "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+        "author": "yutotuy",
+        "date": "Sat, 19 Dec 2026 22:00:07 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--7YRKGMYb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Authorization%253A%2520Bearer%2520%25E3%2582%2592%25E6%259B%25B8%25E3%2581%258F%25E3%2581%25AE%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%25A6%25E3%2580%2581DPoP%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%258A%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yutotuy%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M2ZWEzYmM0ZTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+        "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+        "author": "ほげさん",
+        "date": "Sat, 19 Dec 2026 14:50:47 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--kPEDxXpP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Anthropic%2520%25E3%2581%258C%25E7%2599%25BA%25E8%25A1%25A8%25E3%2581%2597%25E3%2581%259F%25E6%2596%25B0%25E8%25A8%2580%25E8%25AA%259E%2520Rattle%2520%25E3%2581%258C%25E6%25B0%2597%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7%25E8%25A6%2597%25E3%2581%2584%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BB%25E3%2581%2592%25E3%2581%2595%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNlMDU2Mzg4YjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+        "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+        "author": "BpF_BitespotFactory_バイツポットファクトリー",
+        "date": "Sat, 19 Dec 2026 13:37:16 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s---JIQf9S---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:RTX%25203060%252012GB%2520%25E3%2581%25A7%2520Sync-Strata%2520%25E3%2582%2592%25E5%25AE%259F%25E6%25B8%25AC%25EF%25BC%259AQwen4%2520%25E3%2581%258C4%25E5%2580%258D%25E9%2580%259F%25E3%2581%25AE%25E7%25B4%2584100%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%252F%25E7%25A7%2592%252C%252012...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:BpF_BitespotFactor...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRmNGFlZjkzZmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
       {
         "title": "Ceph から学ぶストレージ入門",
         "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
@@ -92,39 +112,18 @@
         "image_url": "https://res.cloudinary.com/zenn/image/upload/s--TV3kqYLl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Ceph%2520%25E3%2581%258B%25E3%2582%2589%25E5%25AD%25A6%25E3%2581%25B6%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25B8%25E5%2585%25A5%25E9%2596%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ray%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkYzZkYjFlNmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
+        "title": "複数プロジェクトを並行で回すときに意識していたこと",
+        "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+        "author": "imue",
+        "date": "Sat, 19 Dec 2026 11:41:33 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--7-2K7j3a--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A4%2587%25E6%2595%25B0%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25B8%25E3%2582%25A7%25E3%2582%25AF%25E3%2583%2588%25E3%2582%2592%25E4%25B8%25A6%25E8%25A1%258C%25E3%2581%25A7%25E5%259B%259E%25E3%2581%2599%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25AB%25E6%2584%258F%25E8%25AD%2598%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:imue%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNkZWM5ZjExNTcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:e-dash%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlmMDc4NmMwMzQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
         "title": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
         "url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
         "author": "福成毅",
         "date": "Sat, 19 Dec 2026 08:19:55 GMT",
         "image_url": "https://res.cloudinary.com/zenn/image/upload/s--g5WQbazL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AD%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%25E6%259C%25AA%25E7%25B5%258C%25E9%25A8%2593%25E3%2581%25AE%25E6%25A9%259F%25E6%25A2%25B0%25E5%25AD%25A6%25E7%25BF%2592%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258C%25E3%2580%2581Claude%2520Code%25E3%2581%25A8%25E5%25AE%259F%25E6%25A9%259F%25E3%2582%2592%25E7%2594%25A8%25E3%2581%2584%25E3%2581%25A6%25E8%25BB%258A%25E8%25BC%2589%25E3%2582%25B3%25E3%2583%258D%25E3%2582%25AF%25E3%2582%25BF%25E3%2582%2592%25E3%2580%258C%25E3%2582%25AB%25E3%2583%2581%25E3%2583%2583%25E3%2580%258D%25E3%2581%25A8%25E5%25B7%25AE%25E3%2581%2597%25E8%25BE%25BC%25E3%2582%2580%25E3%2581%25BE%25E3%2581%25A7%25E3%2581%25AE...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E7%25A6%258F%25E6%2588%2590%25E6%25AF%2585%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA5NTQ0OTVhMzYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A8%25E3%2582%25AF%25E3%2582%25B5%25E3%2582%25A6%25E3%2582%25A3%25E3%2582%25B6%25E3%2583%25BC%25E3%2582%25BA%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWxzQTJFN0VnNXBJTXlGU0Z1VVEtblNYbGtVMk5ocHlVMGRaNlJyWnNMaTJOUG55cz1zOTYtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "M5Stack との蜜月を目指して",
-        "url": "https://zenn.dev/micchiebear/articles/58f75b779194bb",
-        "author": "micchie",
-        "date": "Sat, 19 Dec 2026 07:46:48 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--tWfmiVpl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:M5Stack%2520%25E3%2581%25A8%25E3%2581%25AE%25E8%259C%259C%25E6%259C%2588%25E3%2582%2592%25E7%259B%25AE%25E6%258C%2587%25E3%2581%2597%25E3%2581%25A6%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:micchie%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1ZDg5ZTg1NmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する",
-        "url": "https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook",
-        "author": "gekal",
-        "date": "Sat, 19 Dec 2026 04:40:12 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--T35xk94S--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2580%258CAI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2580%258D%25EF%25BC%2588DS-930%25EF%25BC%2589%25E3%2582%2592%25E6%2595%25B4%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gekal%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2h2bkp6Mm9LMVFNMmt0cnpzbFdtYkRWMDY0VVlBWU1KUktkWlpVdGc9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "Raspberry Pi Pico の動かし方",
-        "url": "https://zenn.dev/megeton/articles/c534f700abf98d",
-        "author": "megeton",
-        "date": "Sat, 19 Dec 2026 04:32:55 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--blrkgUpw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Raspberry%2520Pi%2520Pico%2520%25E3%2581%25AE%25E5%258B%2595%25E3%2581%258B%25E3%2581%2597%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:megeton%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IyMGRmNGE4NjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "人に見せるREADMEをもっとリッチにしよう",
-        "url": "https://zenn.dev/9me/articles/a56f10b524878f",
-        "author": "kume",
-        "date": "Sat, 19 Dec 2026 03:59:45 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--vSg7ACi5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BA%25BA%25E3%2581%25AB%25E8%25A6%258B%25E3%2581%259B%25E3%2582%258BREADME%25E3%2582%2592%25E3%2582%2582%25E3%2581%25A3%25E3%2581%25A8%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2581%25E3%2581%25AB%25E3%2581%2597%25E3%2582%2588%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kume%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlN4Y3RHdF9OVFhJV2tVR2gta3JPRGFocEFFVHV1M1N5NnNaZVh3TVFFenBIN2xWRjZ6dz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       }
     ],
     "github": [
@@ -132,7 +131,7 @@
         "name": "walidboulanouar/freefall",
         "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "stars": 33786,
+        "stars": 36142,
         "language": "Python",
         "owner_avatar": "https://avatars.githubusercontent.com/u/72222865?v=4"
       },
@@ -140,7 +139,7 @@
         "name": "wrong-nebula/sculta",
         "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "url": "https://github.com/wrong-nebula/sculta",
-        "stars": 33170,
+        "stars": 34095,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4"
       },
@@ -148,7 +147,7 @@
         "name": "anthropics/rattle",
         "description": null,
         "url": "https://github.com/anthropics/rattle",
-        "stars": 20900,
+        "stars": 25752,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4"
       },
@@ -156,7 +155,7 @@
         "name": "tiann/iDroid",
         "description": "Open an app. You're in iOS.",
         "url": "https://github.com/tiann/iDroid",
-        "stars": 17045,
+        "stars": 17683,
         "language": "C++",
         "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4"
       },
@@ -164,7 +163,7 @@
         "name": "skuza-oss/vodka",
         "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
         "url": "https://github.com/skuza-oss/vodka",
-        "stars": 14999,
+        "stars": 16083,
         "language": "HLSL",
         "owner_avatar": "https://avatars.githubusercontent.com/u/343916803?v=4"
       },
@@ -172,7 +171,7 @@
         "name": "rokartur/rscode",
         "description": "Visual Studio Code, rebuilt in Rust",
         "url": "https://github.com/rokartur/rscode",
-        "stars": 13801,
+        "stars": 14177,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/79342641?v=4"
       }
