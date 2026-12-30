@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-12-29T04:03:56Z"
+    "last_updated": "2026-12-30T02:19:38Z"
   },
   "trends": {
     "qiita": [
       {
         "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
         "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
-        "likes": 374,
+        "likes": 459,
         "author": "Michinosuke",
         "avatar_url": "https://qiita-image-store.s3.amazonaws.com/0/227791/profile-images/1550453410",
         "tags": [
@@ -18,7 +18,7 @@
       {
         "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
         "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
-        "likes": 178,
+        "likes": 242,
         "author": "yangon",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/4294752/7d04024a6ae3f1dc2bc2c66adfe203254cbc322f/x_large.png?1765337520",
         "tags": [
@@ -30,23 +30,9 @@
         "created_at": "2026-12-27T10:25:29+09:00"
       },
       {
-        "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
-        "url": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9",
-        "likes": 170,
-        "author": "oyashimi_c",
-        "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/4282761/456f759003ae601e67730459c2e9b85550acb278/x_large.png?1792487263",
-        "tags": [
-          "Python",
-          "画像処理",
-          "バーコード",
-          "ネタ"
-        ],
-        "created_at": "2026-12-17T12:20:44+09:00"
-      },
-      {
         "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト",
         "url": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268",
-        "likes": 129,
+        "likes": 135,
         "author": "lychee1223_Lab",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3619612/profile-images/1747686647",
         "tags": [
@@ -58,7 +44,7 @@
       {
         "title": "AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった",
         "url": "https://qiita.com/iwata_at/items/1942de7dd1d55529b29c",
-        "likes": 99,
+        "likes": 105,
         "author": "iwata_at",
         "avatar_url": "https://lh3.googleusercontent.com/a/AGNmyxbguSHCYS7_XhUxw8DVjkHypbvFmukCe2gvO2_W=s96-c",
         "tags": [
@@ -72,7 +58,7 @@
       {
         "title": "開発以外でバリューを出す",
         "url": "https://qiita.com/hikarunwwwwwwwwwwwwwwww/items/45b3ebffb97b6cfc0f46",
-        "likes": 91,
+        "likes": 95,
         "author": "hikarunwwwwwwwwwwwwwwww",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4541179/profile-images/1797944281",
         "tags": [
@@ -82,50 +68,64 @@
           "キャリア"
         ],
         "created_at": "2026-12-22T10:59:44+09:00"
+      },
+      {
+        "title": "【Google Cloud】AWSの感覚で触るとずれる！プロジェクト・API・VPC・IAMの違い早見表",
+        "url": "https://qiita.com/KyoyaNishida/items/12528d550cf92a24f678",
+        "likes": 52,
+        "author": "KyoyaNishida",
+        "avatar_url": "https://lh3.googleusercontent.com/a/AGNmyxYWPI5q-qIdO11MpWG1GKlaIYDh3UCiDhAM1XRO=s96-c",
+        "tags": [
+          "GoogleCloud",
+          "AWS",
+          "初心者",
+          "新卒"
+        ],
+        "created_at": "2026-12-21T01:14:01+09:00"
       }
     ],
     "zenn": [
       {
-        "title": "妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する",
-        "url": "https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust",
-        "author": "mtwtom",
-        "date": "Mon, 28 Dec 2026 23:00:05 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--RzF4BP07--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25A6%25BB%25E3%2581%25AE%25E3%2582%25A2%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%2592%25E5%258B%259D%25E6%2589%258B%25E3%2581%25AB%25E9%25A3%259F%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%2597%25E3%2581%25BE%25E3%2581%2586%25E5%2595%258F%25E9%25A1%258C%25E3%2582%2592%25E3%2580%2581C%25E3%2581%25A8Rust%25E3%2581%25AE%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25AA%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%25A7%25E8%25AA%25AC%25E6%2598%258E%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:mtwtom%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2OGExZDE4ZGMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+        "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+        "author": "izm",
+        "date": "Tue, 29 Dec 2026 12:06:37 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--iAovl_S4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2594%259F%25E6%2588%2590AI%25E3%2581%258C%25E7%2599%25BA%25E5%25B1%2595%25E3%2581%2597%25E3%2581%259F%25E7%258F%25BE%25E5%259C%25A8%25E3%2581%25AB5%25E5%25B9%25B4%25E5%2589%258D%25E3%2581%25AE%25E8%2587%25AA%25E5%2588%2586%25E3%2581%258C%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2597%25E3%2581%2597%25E3%2581%259F%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25AB%25E6%2595%2599%25E3%2581%2588%25E3%2581%259F%25E3%2581%2584%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:izm%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI1NWJlMjU1YWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "守りは基本動作から：IPAのAIセキュリティ短信が紹介する3つの対策で、自チームのアプリを見直した",
-        "url": "https://zenn.dev/tikedash/articles/3b46fbb542f949",
-        "author": "ikeda",
-        "date": "Mon, 28 Dec 2026 23:00:05 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--6eE3X0Ji--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AE%2588%25E3%2582%258A%25E3%2581%25AF%25E5%259F%25BA%25E6%259C%25AC%25E5%258B%2595%25E4%25BD%259C%25E3%2581%258B%25E3%2582%2589%25EF%25BC%259AIPA%25E3%2581%25AEAI%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25AA%25E3%2583%2586%25E3%2582%25A3%25E7%259F%25AD%25E4%25BF%25A1%25E3%2581%258C%25E7%25B4%25B9%25E4%25BB%258B%25E3%2581%2599%25E3%2582%258B3%25E3%2581%25A4%25E3%2581%25AE%25E5%25AF%25BE%25E7%25AD%2596%25E3%2581%25A7%25E3%2580%2581%25E8%2587%25AA%25E3%2583%2581%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E8%25A6%258B%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ikeda%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I2ZTQ3M2Q0ZDAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "2026年 AIハーネスの学びをまとめてみた",
+        "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+        "author": "Kamo Tomoki",
+        "date": "Tue, 29 Dec 2026 12:00:05 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--lIV9GzWv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%2520AI%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AE%25E5%25AD%25A6%25E3%2581%25B3%25E3%2582%2592%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kamo%2520Tomoki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0Y0RMNG9mZXNjSXc0TVFoelYyVEN4a3phNkhpbHc5cVg0UkpYSXV3RUJRV0pvPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "WebView アプリの音楽が、画面を消すと 2 曲目から止まる。Android と iOS で原因は別だった",
-        "url": "https://zenn.dev/herosoundiy/articles/96fcd2c266f74b",
-        "author": "サウン｜herosoundiy",
-        "date": "Mon, 28 Dec 2026 22:09:52 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--wPTLYoYO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:WebView%2520%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AE%25E9%259F%25B3%25E6%25A5%25BD%25E3%2581%258C%25E3%2580%2581%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%2592%25E6%25B6%2588%25E3%2581%2599%25E3%2581%25A8%25202%2520%25E6%259B%25B2%25E7%259B%25AE%25E3%2581%258B%25E3%2582%2589%25E6%25AD%25A2%25E3%2581%25BE%25E3%2582%258B%25E3%2580%2582Android%2520%25E3%2581%25A8%2520iOS%2520%25E3%2581%25A7%25E5%258E%259F%25E5%259B%25A0%25E3%2581%25AF%25E5%2588%25A5%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B5%25E3%2582%25A6%25E3%2583%25B3%25EF%25BD%259Cherosoundiy%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0Q4STFuMmJldmpxVGxzSDBYek9JWVZqTkFLMDFUNEF3dERoRGpIbjdNdFlNNFMwND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた",
+        "url": "https://zenn.dev/kentishi/articles/66c22357266144",
+        "author": "ishiken",
+        "date": "Tue, 29 Dec 2026 11:16:02 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--Op3BbmC3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Datadog%2520%25E3%2581%25AE%2520Rust%2520%25E5%2590%2591%25E3%2581%2591%2520SDK%2520%25E3%2581%25AF%2520OpenTelemetry%2520%25E3%2582%2592%25E3%2581%25A9%25E3%2581%2586%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%25E3%2580%2581%25E5%25AE%259F%25E8%25A3%2585%25E3%2582%2592%25E8%25BF%25BD%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ishiken%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pYcWpXTjM3WVhsNFBqS0I4dlpseE4tWWQxSFlxaWJadUN0ZUZUWXc9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる",
-        "url": "https://zenn.dev/fujishu/articles/331aae2596d568",
-        "author": "fujishu",
-        "date": "Mon, 28 Dec 2026 11:45:19 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--bYil4Sh4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2587%258D%25E3%2581%2584%25E8%2585%25B0%25E3%2582%2592%25E4%25B8%258A%25E3%2581%2592%25E3%2581%25A6AI%25E3%2582%2592%25E5%258B%2589%25E5%25BC%25B7%25E3%2581%2599%25E3%2582%258B%2520-%2520LocalLLM%25E3%2582%2592%25E7%25AB%258B%25E3%2581%25A1%25E4%25B8%258A%25E3%2581%2592%25E3%2581%25A6SKILL.md%25E3%2582%2592%25E4%25BD%259C%25E3%2582%2589%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:fujishu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyMWVhMzc0ZDMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた",
+        "url": "https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions",
+        "author": "medium_cbsc",
+        "date": "Tue, 29 Dec 2026 07:03:41 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--LnJ4Enbw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2597%25E3%2583%25B3%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25A4%25E3%2583%2588%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2581%25AFClaude%25E3%2581%25AE%25E4%25BB%25A3%25E3%2582%258F%25E3%2582%258A%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%25E3%2581%258B%25EF%25BC%259AQwen%25E3%2581%25A8Muse%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2597%25E3%2580%258150%25E5%2595%258F%25E3%2581%25A7%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:medium_cbsc%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnpfMW9QV0puVG5tajRrOVM2UnNoSVc3NGF0V2JEY0hvbER6T1U3MkxYeFVfODR0YV89czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "SNSの隅に小さな広場を作った話",
-        "url": "https://zenn.dev/betoneto/articles/1b889f15b82c84",
-        "author": "betoneto",
-        "date": "Mon, 28 Dec 2026 07:01:26 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--S1egSh6K--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SNS%25E3%2581%25AE%25E9%259A%2585%25E3%2581%25AB%25E5%25B0%258F%25E3%2581%2595%25E3%2581%25AA%25E5%25BA%2583%25E5%25A0%25B4%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:betoneto%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y2YjNkYWMyNGMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+        "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+        "author": "Takashi Yoneyama",
+        "date": "Tue, 29 Dec 2026 05:06:29 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--ILDHX6R7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E5%2589%258D%25E6%258F%2590%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E3%2581%258C%25E8%25BE%259B%25E3%2581%2599%25E3%2581%258E%25E3%2582%258B%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E7%2594%259F%25E3%2581%258D%25E6%25AE%258B%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E8%2589%25B2%25E3%2580%2585%25E3%2581%25A8%25E5%25B7%25A5%25E5%25A4%25AB%25E3%2581%2597%25E3%2581%259F2026%25E5%25B9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Takashi%2520Yoneyama%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjOGQ2ZDA5MjQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "LLMを使って自分専用の推薦システムを作る",
-        "url": "https://zenn.dev/catatsuy/articles/ae2dcf867e7404",
-        "author": "catatsuy",
-        "date": "Mon, 28 Dec 2026 05:57:46 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--tRjFzmHF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:LLM%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E8%2587%25AA%25E5%2588%2586%25E5%25B0%2582%25E7%2594%25A8%25E3%2581%25AE%25E6%258E%25A8%25E8%2596%25A6%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:catatsuy%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NiYTVlYjRjMTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
+        "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
+        "author": "みゃっちー",
+        "date": "Tue, 29 Dec 2026 00:28:32 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--qJ3Mb15W--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AWS%2520WAF%25E3%2581%25AE%25E5%259B%25BD%25E5%25A4%2596%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E3%2581%258B%25E3%2582%2589%25E6%25A4%259C%25E7%25B4%25A2%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25B3%25E3%2581%25AE%25E3%2582%25AF%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%25A9%25E3%2583%25BC%25E3%2582%2592Bot%2520Control%25E3%2581%25A7%25E9%2599%25A4%25E5%25A4%2596%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BF%25E3%2582%2583%25E3%2581%25A3%25E3%2581%25A1%25E3%2583%25BC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE0ZGJmNGM4ZjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       }
     ],
     "github": [
@@ -133,7 +133,7 @@
         "name": "walidboulanouar/freefall",
         "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "stars": 46400,
+        "stars": 47072,
         "language": "Python",
         "owner_avatar": "https://avatars.githubusercontent.com/u/72222865?v=4"
       },
@@ -141,7 +141,7 @@
         "name": "wrong-nebula/sculta",
         "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "url": "https://github.com/wrong-nebula/sculta",
-        "stars": 41322,
+        "stars": 41941,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4"
       },
@@ -149,7 +149,7 @@
         "name": "anthropics/rattle",
         "description": null,
         "url": "https://github.com/anthropics/rattle",
-        "stars": 34151,
+        "stars": 34373,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4"
       },
@@ -157,25 +157,25 @@
         "name": "the-shop/mitnc",
         "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
         "url": "https://github.com/the-shop/mitnc",
-        "stars": 25873,
+        "stars": 26122,
         "language": "",
         "owner_avatar": "https://avatars.githubusercontent.com/u/15170113?v=4"
-      },
-      {
-        "name": "tiann/iDroid",
-        "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-        "url": "https://github.com/tiann/iDroid",
-        "stars": 22783,
-        "language": "C++",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4"
       },
       {
         "name": "anomalyco/blood",
         "description": "A stupidly fast language for building anything.",
         "url": "https://github.com/anomalyco/blood",
-        "stars": 20418,
+        "stars": 23675,
         "language": "C",
         "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4"
+      },
+      {
+        "name": "tiann/iDroid",
+        "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+        "url": "https://github.com/tiann/iDroid",
+        "stars": 23422,
+        "language": "C++",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4"
       }
     ]
   }
