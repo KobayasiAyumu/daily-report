@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T02:18:41Z"
+    "last_updated": "2027-01-02T02:19:41Z"
   },
   "trends": {
     "qiita": [
       {
         "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
         "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
-        "likes": 574,
+        "likes": 578,
         "author": "Michinosuke",
         "avatar_url": "https://qiita-image-store.s3.amazonaws.com/0/227791/profile-images/1550453410",
         "tags": [
@@ -18,7 +18,7 @@
       {
         "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
         "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
-        "likes": 281,
+        "likes": 288,
         "author": "yangon",
         "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/4294752/7d04024a6ae3f1dc2bc2c66adfe203254cbc322f/x_large.png?1765337520",
         "tags": [
@@ -32,7 +32,7 @@
       {
         "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト",
         "url": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268",
-        "likes": 149,
+        "likes": 151,
         "author": "lychee1223_Lab",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3619612/profile-images/1747686647",
         "tags": [
@@ -42,23 +42,9 @@
         "created_at": "2026-12-23T00:33:54+09:00"
       },
       {
-        "title": "AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった",
-        "url": "https://qiita.com/iwata_at/items/1942de7dd1d55529b29c",
-        "likes": 116,
-        "author": "iwata_at",
-        "avatar_url": "https://lh3.googleusercontent.com/a/AGNmyxbguSHCYS7_XhUxw8DVjkHypbvFmukCe2gvO2_W=s96-c",
-        "tags": [
-          "生成AI",
-          "AI駆動開発",
-          "コードレビュー",
-          "チーム開発"
-        ],
-        "created_at": "2026-12-19T23:28:14+09:00"
-      },
-      {
         "title": "開発以外でバリューを出す",
         "url": "https://qiita.com/hikarunwwwwwwwwwwwwwwww/items/45b3ebffb97b6cfc0f46",
-        "likes": 102,
+        "likes": 103,
         "author": "hikarunwwwwwwwwwwwwwwww",
         "avatar_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4541179/profile-images/1797944281",
         "tags": [
@@ -70,21 +56,63 @@
         "created_at": "2026-12-22T10:59:44+09:00"
       },
       {
-        "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
-        "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f",
-        "likes": 57,
-        "author": "poruruba",
-        "avatar_url": "https://qiita-image-store.s3.amazonaws.com/0/261826/profile-images/1531915474",
+        "title": "「AIくささ」の指摘まとめ 2026年版",
+        "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+        "likes": 79,
+        "author": "piijey",
+        "avatar_url": "https://avatars3.githubusercontent.com/u/42711738?v=4",
         "tags": [
-          "ClaudeCode",
-          "OpenStreetMap",
           "生成AI",
-          "AIエージェント"
+          "文章術",
+          "日本語",
+          "自然言語処理"
         ],
-        "created_at": "2026-12-28T02:04:48+09:00"
+        "created_at": "2026-12-30T12:26:12+09:00"
+      },
+      {
+        "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記",
+        "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+        "likes": 66,
+        "author": "_nambu_",
+        "avatar_url": "https://s3-ap-northeast-1.amazonaws.com/qiita-image-store/0/146077/a1cf88a1ae386b233000dd36d1b0c1185fc1c201/x_large.png?1730189511",
+        "tags": [
+          "クソアプリ",
+          "クソアプリアドベントカレンダー2026",
+          "M365Copilot",
+          "時間の浪費"
+        ],
+        "created_at": "2026-12-23T00:25:40+09:00"
       }
     ],
     "zenn": [
+      {
+        "title": "2027 年は Applied AI と Anything Factory の元年になる",
+        "url": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+        "author": "りいた",
+        "date": "Fri, 01 Jan 2027 16:42:30 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--W3SXhsUo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2027%2520%25E5%25B9%25B4%25E3%2581%25AF%2520Applied%2520AI%2520%25E3%2581%25A8%2520Anything%2520Factory%2520%25E3%2581%25AE%25E5%2585%2583%25E5%25B9%25B4%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258A%25E3%2581%2584%25E3%2581%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFlYThhYWM1ZDMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+        "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+        "author": "Tatsunori Nakano",
+        "date": "Fri, 01 Jan 2027 14:43:55 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--XMWDAqP6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2583%2599%25E3%2583%25BC%25E3%2582%25B9%25E3%2581%258C%25E5%2594%25AF%25E4%25B8%2580%25E3%2581%25AE%25E6%25AD%25A3%25E3%2581%25AA%25E3%2582%2589%25E9%2596%25A2%25E6%2595%25B0%25E5%259E%258B%25E3%2583%2589%25E3%2583%25A1%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%2592%25E6%258E%25A1%25E7%2594%25A8%25E3%2581%2597%25E3%2581%259F%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Tatsunori%2520Nakano%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkY2VhNDgwYWUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2583%259D%25E3%2583%25AA%25E3%2582%25B3%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhhNDg0ZDExOTguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "今年の生成AIのテーマは「局所と大域」である",
+        "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+        "author": "tesla",
+        "date": "Fri, 01 Jan 2027 01:38:39 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--dg4NreA5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%258A%25E5%25B9%25B4%25E3%2581%25AE%25E7%2594%259F%25E6%2588%2590AI%25E3%2581%25AE%25E3%2583%2586%25E3%2583%25BC%25E3%2583%259E%25E3%2581%25AF%25E3%2580%258C%25E5%25B1%2580%25E6%2589%2580%25E3%2581%25A8%25E5%25A4%25A7%25E5%259F%259F%25E3%2580%258D%25E3%2581%25A7%25E3%2581%2582%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tesla%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q3MmIzODI1NzEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
+      {
+        "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+        "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+        "author": "ぱご",
+        "date": "Fri, 01 Jan 2027 01:32:34 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--3ugeGCpa--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2596%258B%25E7%2599%25BA%25E3%2583%25BB%25E6%2583%2585%25E5%25A0%25B1%25E5%258F%258E%25E9%259B%2586%25E3%2583%25BB%25E8%25A8%2598%25E6%2586%25B6%25E5%2585%25B1%25E6%259C%2589%25E3%2581%25BE%25E3%2581%25A7%25E3%2580%2581T3%2520Code%25E3%2581%25A8VPS%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25E5%2580%258B%25E4%25BA%25BA%25E7%2594%25A8AI%25E7%2592%25B0%25E5%25A2%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25B1%25E3%2581%2594%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwOTIxYTU2NTIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      },
       {
         "title": "2027年のエンジニアの生き残り戦略を考えてみた",
         "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
@@ -93,39 +121,11 @@
         "image_url": "https://res.cloudinary.com/zenn/image/upload/s--abcA4pfc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2027%25E5%25B9%25B4%25E3%2581%25AE%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E7%2594%259F%25E3%2581%258D%25E6%25AE%258B%25E3%2582%258A%25E6%2588%25A6%25E7%2595%25A5%25E3%2582%2592%25E8%2580%2583%25E3%2581%2588%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:poly_soft%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MwMjkwYzY0OGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       },
       {
-        "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
-        "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
-        "author": "ニコ",
-        "date": "Thu, 31 Dec 2026 10:02:05 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--70vJvtjx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E8%25A8%2598%25E6%2586%25B6%25E5%259F%25BA%25E7%259B%25A4%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25A8%25E5%25AE%259F%25E8%25A3%2585%25EF%25BD%259CAgent%2520Architecture%25EF%25BC%25882%252F4%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%258B%25E3%2582%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRkNTM3YjIxYzkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
-        "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
-        "author": "ニコ",
-        "date": "Thu, 31 Dec 2026 10:01:53 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--JgiGK1eO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%25B7%25B1%25E6%2594%25B9%25E5%2596%2584%25E5%259E%258BAI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%25E6%2580%259D%25E6%2583%25B3%25E3%2581%25A8%25E5%2585%25A8%25E4%25BD%2593%25E5%2583%258F%25EF%25BD%259CAgent%2520Architecture%25EF%25BC%25881%252F4%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%258B%25E3%2582%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRkNTM3YjIxYzkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
-        "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
-        "author": "nukanoto",
-        "date": "Thu, 31 Dec 2026 08:38:19 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--3DcDJaut--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A9%25B3%25E8%25A7%25A3%2520%25E7%25AD%2591%25E6%25B3%25A2%25E5%25A4%25A7%25E5%25AD%25A6%25E5%25AD%25A6%25E5%259C%2592%25E7%25A5%25AD%25E3%2582%2592%25E6%2594%25AF%25E3%2581%2588%25E3%2581%259F%25E7%2594%259F%25E9%2585%258D%25E4%25BF%25A1%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2583%25A9%25E3%2581%25AE%25E5%2585%25A8%25E8%25B2%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:nukanoto%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IwZmRiNGUyNWYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E7%25AD%2591%25E6%25B3%25A2%25E5%25A4%25A7%25E5%25AD%25A6%25E5%25AD%25A6%25E5%259C%2592%25E7%25A5%25AD%25E5%25AE%259F%25E8%25A1%258C%25E5%25A7%2594%25E5%2593%25A1%25E4%25BC%259A%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVBLYXl1OGxBdFZ2azhyYmFDQTJpaWlpeUN5RnIyekI1ZzhIckxNbWx0VURhYUs3Zz1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
-        "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
-        "author": "クルミ",
-        "date": "Thu, 31 Dec 2026 08:30:48 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--Fkor9LEj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:IT%25E5%2582%2599%25E5%2593%2581%25E3%2581%25AE%25E4%25BA%25A4%25E6%258F%259B%25E3%2583%25BB%25E8%25B2%25B8%25E4%25B8%258E%25E3%2582%2592%25E3%2580%258CiPad%25E3%2581%25A7%25E5%258F%2597%25E3%2581%2591%25E5%258F%2596%25E3%2582%258B%25E3%2581%25A0%25E3%2581%2591%25E3%2580%258D%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%25EF%25BC%2588Slack%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25BC%2520%25C3%2597%2520Notion%2520%25C3%2597%2520AWS%2520L...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25AF%25E3%2583%25AB%25E3%2583%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZkM2I4Njk4ZmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-      },
-      {
-        "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
-        "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
-        "author": "Masaki Otsuki",
-        "date": "Thu, 31 Dec 2026 08:23:38 GMT",
-        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--18n_CzHb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%25E3%2580%2581%25E3%2582%25AA%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25B9LLM%25E3%2581%25AF%25E5%25AE%259F%25E5%258B%2599%25E3%2581%25A7%25E4%25BD%25BF%25E3%2581%2588%25E3%2582%258B%25E3%2581%25BE%25E3%2581%25A7%25E3%2581%25AB%25E9%2580%25B2%25E5%258C%2596%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Masaki%2520Otsuki%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NmY2I5ZTgzZjEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:neoAI%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI0YWUxMzI3YzguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
+        "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
+        "author": "task4233",
+        "date": "Thu, 31 Dec 2026 22:05:06 GMT",
+        "image_url": "https://res.cloudinary.com/zenn/image/upload/s--YYjo6dMy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2581%258C%25E4%25BE%25B5%25E5%25AE%25B3%25E3%2581%2595%25E3%2582%258C%25E3%2581%25A6%25E3%2582%2582%25E3%2580%258C%25E8%25AA%25B0%25E3%2581%258C%25E4%25BD%2595%25E3%2582%2592%25E6%2589%25BF%25E8%25AA%258D%25E3%2581%2597%25E3%2581%259F%25E3%2581%258B%25E3%2580%258D%25E3%2582%2592%25E5%2581%25BD%25E3%2582%258C%25E3%2581%25AA%25E3%2581%2584%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%25AF%25E4%25BD%259C%25E3%2582%258C%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:task4233%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q2NTVmNTg3OGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
       }
     ],
     "github": [
@@ -133,31 +133,31 @@
         "name": "walidboulanouar/freefall",
         "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "stars": 48313,
+        "stars": 48790,
         "language": "Python",
         "owner_avatar": "https://avatars.githubusercontent.com/u/72222865?v=4"
-      },
-      {
-        "name": "anthropics/rattle",
-        "description": null,
-        "url": "https://github.com/anthropics/rattle",
-        "stars": 34746,
-        "language": "Rust",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4"
       },
       {
         "name": "anomalyco/blood",
         "description": "A stupidly fast language for building anything.",
         "url": "https://github.com/anomalyco/blood",
-        "stars": 32727,
+        "stars": 35947,
         "language": "C",
         "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4"
+      },
+      {
+        "name": "anthropics/rattle",
+        "description": null,
+        "url": "https://github.com/anthropics/rattle",
+        "stars": 34860,
+        "language": "Rust",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4"
       },
       {
         "name": "the-shop/mitnc",
         "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
         "url": "https://github.com/the-shop/mitnc",
-        "stars": 26677,
+        "stars": 26806,
         "language": "",
         "owner_avatar": "https://avatars.githubusercontent.com/u/15170113?v=4"
       },
@@ -165,7 +165,7 @@
         "name": "tiann/iDroid",
         "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
         "url": "https://github.com/tiann/iDroid",
-        "stars": 24910,
+        "stars": 25616,
         "language": "C++",
         "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4"
       },
@@ -173,7 +173,7 @@
         "name": "fursonek/smooth",
         "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
         "url": "https://github.com/fursonek/smooth",
-        "stars": 14274,
+        "stars": 15494,
         "language": "Rust",
         "owner_avatar": "https://avatars.githubusercontent.com/u/47711797?v=4"
       }
